@@ -1,0 +1,19 @@
+{
+  "name": "miku-chatbot",
+  "version": "1.0.0",
+  "description": "Miku Live2D Chatbot",
+  "main": "serverexpress.js",
+  "scripts": {
+    "start": "node serverexpress.js",
+    "dev": "node serverexpress.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}

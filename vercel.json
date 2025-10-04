@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "serverexpress.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/serverexpress.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/serverexpress.js"
+    }
+  ]
+}
